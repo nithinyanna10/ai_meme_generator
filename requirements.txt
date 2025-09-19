@@ -1,0 +1,8 @@
+streamlit
+requests
+praw
+pillow
+python-dotenv
+pandas
+numpy
+openai
